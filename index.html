@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KOMPETEN · Partner HR untuk Bisnis yang Bertumbuh</title>
+  <meta name="description" content="KOMPETEN adalah partner HR senior untuk UKM, bisnis keluarga, dan startup di Indonesia. Rapikan aturan kerja, struktur gaji, dan rekrutmen langkah demi langkah.">
+  <meta name="theme-color" content="#0B0B0F">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-sky-field.jpg" media="(min-width: 768px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/hero-sky-field-m.jpg" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="progress" data-progress aria-hidden="true"></div>
+  <!-- Icon sprite: Lucide outline glyphs (DESIGN.md §8.3), stroke set in CSS -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol>
+    <symbol id="i-user-search" viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></symbol>
+    <symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/><path d="m18 15-2-2"/><path d="m15 18-2-2"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></symbol>
+    <symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path class="fill" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.11.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35Zm-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.37l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88Zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#konten">Lompat ke konten</a>
+
+  <!-- ============ NAVBAR (DESIGN.md §7.1) ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <!-- Logo supplied by the owner: assets/img/logo.png (transparent, cropped from the original file) -->
+      <a class="nav__logo" href="#beranda" aria-label="KOMPETEN, kembali ke atas"><img src="assets/img/logo.png" width="400" height="67" alt=""></a>
+
+      <nav class="nav__links" aria-label="Navigasi utama">
+        <ul>
+          <li><a class="nav__link" href="#beranda" data-spy="beranda">Beranda</a></li>
+          <li class="nav__dd" data-dropdown>
+            <button class="nav__link nav__dd-toggle" type="button" aria-expanded="false" aria-controls="dd-layanan" data-spy="layanan">
+              Layanan <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </button>
+            <div class="nav__dd-panel" id="dd-layanan" hidden>
+              <a class="dd-item" href="#layanan" data-service-link="partner">
+                <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg></span>
+                <span><span class="dd-item__name">Kompeten Partner</span><span class="dd-item__desc">HR Virtual Manager dan proyek HR khusus</span></span>
+              </a>
+              <a class="dd-item" href="#layanan" data-service-link="hire">
+                <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-user-search"/></svg></span>
+                <span><span class="dd-item__name">Kompeten Hire</span><span class="dd-item__desc">Rekrutmen terstruktur dengan garansi</span></span>
+              </a>
+              <a class="dd-item" href="#layanan" data-service-link="mind">
+                <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-heart-handshake"/></svg></span>
+                <span><span class="dd-item__name">Kompeten Mind</span><span class="dd-item__desc">Konseling, coaching, dan asesmen pemimpin</span></span>
+              </a>
+              <a class="dd-item" href="#layanan" data-service-link="lab">
+                <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-graduation"/></svg></span>
+                <span><span class="dd-item__name">Kompeten Lab</span><span class="dd-item__desc">Workshop, event, dan e-book HR</span></span>
+              </a>
+            </div>
+          </li>
+          <li><a class="nav__link" href="#cek-kesehatan" data-spy="cek-kesehatan">Cek Kesehatan HR</a></li>
+          <li><a class="nav__link" href="#tentang" data-spy="tentang">Tentang</a></li>
+          <li><a class="nav__link" href="#kontak" data-spy="kontak">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__right">
+        <a class="nav__quiet" href="https://www.linkedin.com/company/kompeten-hrmagency/jobs/" target="_blank" rel="noopener">Karier</a>
+        <a class="btn btn--dark btn--sm" href="https://wa.me/6285284551505" data-wa="Beranda" data-track="wa-nav" target="_blank" rel="noopener">Konsultasi</a>
+      </div>
+
+      <button class="nav__menu-btn" type="button" aria-expanded="false" aria-controls="mobile-sheet" aria-label="Buka menu" data-menu-open>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile navigation sheet (DESIGN.md §7.1 mobile) -->
+  <div class="sheet" id="mobile-sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden data-sheet>
+    <div class="sheet__top">
+      <span class="nav__logo"><img src="assets/img/logo.png" width="400" height="67" alt="KOMPETEN"></span>
+      <button class="nav__menu-btn" type="button" aria-label="Tutup menu" data-menu-close>
+        <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+    <nav class="sheet__nav" aria-label="Navigasi seluler">
+      <a href="#beranda" data-sheet-link>Beranda</a>
+      <div class="sheet__group">
+        <span class="sheet__group-label">Layanan</span>
+        <a href="#layanan" data-sheet-link data-service-link="partner">Kompeten Partner</a>
+        <a href="#layanan" data-sheet-link data-service-link="hire">Kompeten Hire</a>
+        <a href="#layanan" data-sheet-link data-service-link="mind">Kompeten Mind</a>
+        <a href="#layanan" data-sheet-link data-service-link="lab">Kompeten Lab</a>
+      </div>
+      <a href="#cek-kesehatan" data-sheet-link>Cek Kesehatan HR</a>
+      <a href="#tentang" data-sheet-link>Tentang</a>
+      <a href="#kontak" data-sheet-link>Kontak</a>
+      <a class="sheet__quiet" href="https://www.linkedin.com/company/kompeten-hrmagency/jobs/" target="_blank" rel="noopener">Karier</a>
+    </nav>
+    <div class="sheet__cta">
+      <a class="btn btn--lime btn--lg btn--block" href="https://wa.me/6285284551505" data-wa="Beranda" data-track="wa-sheet" target="_blank" rel="noopener">
+        Konsultasi via WhatsApp <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <main id="konten">
+    <!-- ============ 1 · HERO (L1, §7.3) ============ -->
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="hero__frame">
+        <div class="hero__sky" aria-hidden="true"></div>
+        <picture class="hero__media">
+          <source media="(max-width: 767px)" srcset="assets/img/hero-sky-field-m.jpg" width="1100" height="733">
+          <img class="hero__photo" src="assets/img/hero-sky-field.jpg" width="2200" height="1466" alt="" fetchpriority="high" decoding="async">
+        </picture>
+
+        <div class="hero__content">
+          <p class="hero__badge" data-hero-in>
+            <svg class="icon icon--xs" aria-hidden="true"><use href="#i-building"/></svg>
+            Dipercaya 50+ perusahaan di Indonesia
+          </p>
+          <h1 class="hero__title" id="hero-title" data-hero-in>
+            <span class="hero__line">Rapikan HR Bisnis Anda,</span>
+            <span class="hero__line"><em class="serif">Satu Langkah</em> Demi Satu Langkah</span>
+          </h1>
+          <p class="hero__sub" data-hero-in>Partner HR senior untuk bisnis yang sedang bertumbuh. Kami bantu rapikan aturan kerja, struktur gaji, dan rekrutmen bersama tim Anda.</p>
+          <div class="hero__actions" data-hero-in>
+            <a class="btn btn--lime btn--md" href="https://wa.me/6285284551505" data-wa="Beranda" data-track="wa-hero" target="_blank" rel="noopener">
+              Konsultasi via WhatsApp <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <a class="btn btn--white btn--md" href="#cek-kesehatan" data-track="ohc-hero">Cek Kesehatan HR Gratis</a>
+          </div>
+        </div>
+
+        <div class="hero__showcase" data-hero-showcase>
+          <!-- Phone: sample Mini OHC result (DESIGN.md §7.3 [K]) -->
+          <div class="phone" role="img" aria-label="Contoh hasil Cek Kesehatan HR: skor 72 persen, status perlu perhatian, dengan dua area prioritas yaitu struktur gaji dan kebijakan kerja." data-hero-phone>
+            <div class="phone__screen" aria-hidden="true">
+              <div class="phone__head">
+                <div class="phone__notch"></div>
+                <div class="phone__head-row">
+                  <span>Hasil Cek Kesehatan HR</span>
+                  <span class="chip chip--onblue">Contoh</span>
+                </div>
+              </div>
+              <div class="phone__body">
+                <div class="score">
+                  <svg class="score__ring" viewBox="0 0 80 80">
+                    <circle cx="40" cy="40" r="33" class="score__track"/>
+                    <circle cx="40" cy="40" r="33" class="score__val" style="--p:.72"/>
+                  </svg>
+                  <div class="score__txt"><strong>72%</strong><span>Skor HR</span></div>
+                </div>
+                <span class="chip chip--attention">PERLU PERHATIAN</span>
+                <svg class="radar" viewBox="0 0 120 120">
+                  <polygon class="radar__grid" points="60.0,14.0 92.5,27.5 106.0,60.0 92.5,92.5 60.0,106.0 27.5,92.5 14.0,60.0 27.5,27.5"/>
+                  <polygon class="radar__grid" points="60.0,29.6 81.5,38.5 90.4,60.0 81.5,81.5 60.0,90.4 38.5,81.5 29.6,60.0 38.5,38.5"/>
+                  <polygon class="radar__grid" points="60.0,44.8 70.7,49.3 75.2,60.0 70.7,70.7 60.0,75.2 49.3,70.7 44.8,60.0 49.3,49.3"/>
+                  <path class="radar__grid" d="M60 60 60 14M60 60 92.5 27.5M60 60 106 60M60 60 92.5 92.5M60 60 60 106M60 60 27.5 92.5M60 60 14 60M60 60 27.5 27.5"/>
+                  <polygon class="radar__data" points="60.0,22.3 75.6,44.4 85.8,60.0 84.1,84.1 60.0,88.5 31.4,88.6 41.6,60.0 37.9,37.9"/>
+                </svg>
+                <p class="phone__label">Area prioritas</p>
+                <div class="prio"><span class="prio__dot prio__dot--crit"></span>Struktur Gaji<b>48%</b></div>
+                <div class="prio"><span class="prio__dot prio__dot--vul"></span>Kebijakan Kerja<b>56%</b></div>
+                <div class="phone__cta">Chat via WhatsApp</div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="float-card float-card--left" aria-label="Contoh kartu Rencana Prioritas HR" data-float>
+            <figcaption class="float-card__title">Rencana Prioritas HR</figcaption>
+            <div class="plan-row">
+              <span class="icon-tile icon-tile--sm"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-banknote"/></svg></span>
+              <span class="plan-row__main"><span class="plan-row__name">Struktur Gaji</span><span class="bar"><span style="--w:60%"></span></span></span>
+              <span class="plan-row__pct">60%</span>
+            </div>
+            <div class="plan-row">
+              <span class="icon-tile icon-tile--sm"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-file-text"/></svg></span>
+              <span class="plan-row__main"><span class="plan-row__name">Kebijakan Kerja</span><span class="bar"><span style="--w:35%"></span></span></span>
+              <span class="plan-row__pct">35%</span>
+            </div>
+          </figure>
+
+          <figure class="float-card float-card--right" aria-label="Contoh kartu Progres Rekrutmen" data-float>
+            <figcaption class="float-card__title">Progres Rekrutmen</figcaption>
+            <div class="hire-row"><span class="hire-row__role">Staf Admin Keuangan</span><span class="chip chip--code">Interview User</span><span class="dot dot--blue" aria-hidden="true"></span></div>
+            <div class="hire-row"><span class="hire-row__role">Supervisor Produksi</span><span class="chip chip--code">Psikotes</span><span class="dot dot--amber" aria-hidden="true"></span></div>
+            <div class="hire-row"><span class="hire-row__role">Sales Executive</span><span class="chip chip--code">Offering</span><span class="dot dot--green" aria-hidden="true"></span></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2 · INTRO + BENTO (L2, §7.5–7.6) ============ -->
+    <section class="section intro" id="tentang" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="meta-row" data-reveal>
+          <p class="section-label">[ <em>Tentang Kompeten</em> ]</p>
+          <p class="meta-row__note"><span>© 2026</span>Partner HR untuk UKM, bisnis keluarga, dan startup di Indonesia.</p>
+        </div>
+        <h2 class="visually-hidden" id="intro-title">Tentang KOMPETEN</h2>
+        <p class="statement" data-statement>
+          <span class="statement__ink">Banyak bisnis tumbuh lebih cepat dari sistem HR-nya.</span>
+          <span class="statement__muted">KOMPETEN membantu merapikannya, satu langkah demi satu langkah.</span>
+        </p>
+
+        <div class="bento" data-stagger>
+          <article class="bento__cell bento__photo card-hover">
+            <img src="assets/img/bento-owner-phone.jpg" width="1000" height="667" loading="lazy" decoding="async" alt="Pemilik usaha tersenyum sambil membaca ponsel">
+            <div class="bento__overlay">
+              <p class="stat-lg"><span data-count="50">50</span>+</p>
+              <p class="bento__cap">perusahaan dibantu di 5+ kota</p>
+            </div>
+          </article>
+
+          <article class="bento__cell bento__grey card-hover">
+            <span class="icon-tile icon-tile--white"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+            <div>
+              <p class="bento__label">Talenta ditempatkan</p>
+              <p class="stat-xl"><span data-count="50">50</span>+</p>
+              <p class="bento__note">melalui Kompeten Hire, untuk bisnis yang sedang membangun timnya.</p>
+            </div>
+          </article>
+
+          <article class="bento__cell bento__white card-hover">
+            <div>
+              <p class="bento__label">Proyek organisasi</p>
+              <p class="stat-xl"><span data-count="30">30</span>+</p>
+            </div>
+            <ul class="tag-list" aria-label="Contoh jenis proyek">
+              <li>Struktur gaji</li>
+              <li>Peraturan perusahaan</li>
+              <li>Struktur organisasi</li>
+            </ul>
+          </article>
+
+          <article class="bento__cell bento__dark">
+            <p class="bento__dark-title">Cek kesehatan HR Anda</p>
+            <p class="bento__dark-note">Gratis, sekitar 10 menit.</p>
+            <a class="btn btn--lime btn--sm" href="#cek-kesehatan" data-track="ohc-bento">
+              Mulai Cek <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3 · LAYANAN UTAMA (L3, §7.7) ============ -->
+    <section class="section services" id="layanan" aria-labelledby="services-title">
+      <div class="container services__grid">
+        <div class="services__text">
+          <div data-reveal>
+            <p class="section-label">[ <em>Layanan Utama</em> ]</p>
+            <h2 class="h2" id="services-title">Satu Partner untuk <em class="serif">Semua Langkah HR</em></h2>
+            <span class="rule" aria-hidden="true"></span>
+          </div>
+
+          <ul class="svc-list" data-svc-list>
+            <li class="svc is-open" data-svc="partner">
+              <button class="svc__head" type="button" aria-expanded="true" aria-controls="svc-partner-body" id="svc-partner-btn">
+                <span class="icon-circle"><svg class="icon icon--md" aria-hidden="true"><use href="#i-building"/></svg></span>
+                <span class="svc__title">Kompeten Partner</span>
+                <svg class="icon icon--sm svc__chev" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </button>
+              <div class="svc__body" id="svc-partner-body" role="region" aria-labelledby="svc-partner-btn"><div>
+                <p>HR Virtual Manager bulanan, proyek khusus seperti struktur gaji dan peraturan perusahaan, serta pendampingan untuk pemilik dan direksi.</p>
+              </div></div>
+            </li>
+            <li class="svc" data-svc="hire">
+              <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-hire-body" id="svc-hire-btn">
+                <span class="icon-circle"><svg class="icon icon--md" aria-hidden="true"><use href="#i-user-search"/></svg></span>
+                <span class="svc__title">Kompeten Hire</span>
+                <svg class="icon icon--sm svc__chev" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </button>
+              <div class="svc__body" id="svc-hire-body" role="region" aria-labelledby="svc-hire-btn"><div>
+                <p>Rekrutmen terstruktur, dari profil jabatan dan seleksi sampai kandidat mulai bekerja, dengan garansi penggantian.</p>
+              </div></div>
+            </li>
+            <li class="svc" data-svc="mind">
+              <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-mind-body" id="svc-mind-btn">
+                <span class="icon-circle"><svg class="icon icon--md" aria-hidden="true"><use href="#i-heart-handshake"/></svg></span>
+                <span class="svc__title">Kompeten Mind</span>
+                <svg class="icon icon--sm svc__chev" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </button>
+              <div class="svc__body" id="svc-mind-body" role="region" aria-labelledby="svc-mind-btn"><div>
+                <p>Konseling, coaching, dan Leadership Readiness Assessment untuk menjaga kesehatan mental tim dan kesiapan calon pemimpin.</p>
+              </div></div>
+            </li>
+            <li class="svc" data-svc="lab">
+              <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-lab-body" id="svc-lab-btn">
+                <span class="icon-circle"><svg class="icon icon--md" aria-hidden="true"><use href="#i-graduation"/></svg></span>
+                <span class="svc__title">Kompeten Lab</span>
+                <svg class="icon icon--sm svc__chev" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </button>
+              <div class="svc__body" id="svc-lab-body" role="region" aria-labelledby="svc-lab-btn"><div>
+                <p>Workshop, event, dan e-book praktis tentang HR untuk pemilik bisnis dan tim HR internal.</p>
+              </div></div>
+            </li>
+          </ul>
+
+          <a class="btn btn--dark btn--md services__cta" href="https://wa.me/6285284551505" data-wa="Beranda · Partner" data-svc-cta data-track="wa-service" target="_blank" rel="noopener">
+            <span data-svc-cta-label>Tanya soal Kompeten Partner</span>
+            <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+
+        <div class="services__visual" data-reveal-frame>
+          <div class="frame">
+            <div class="frame__inner" aria-live="polite">
+              <!-- Partner -->
+              <div class="pv is-active" data-pv="partner" role="img" aria-label="Contoh dasbor HR Virtual Manager dengan enam area kerja dan statusnya">
+                <div class="pv__head" aria-hidden="true"><span class="pv__title">HR Virtual Manager</span><span class="pv__meta">Contoh dasbor klien</span></div>
+                <ul class="pv__rows" aria-hidden="true">
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-network"/></svg></span>Struktur Organisasi<span class="chip chip--healthy">Aktif</span><b>100%</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-file-text"/></svg></span>Peraturan Perusahaan<span class="chip chip--attention">Dalam Proses</span><b>70%</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-banknote"/></svg></span>Struktur Gaji &amp; Benefit<span class="chip chip--attention">Dalam Proses</span><b>55%</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-user-search"/></svg></span>Rekrutmen &amp; Onboarding<span class="chip chip--healthy">Aktif</span><b>90%</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-target"/></svg></span>Manajemen Kinerja<span class="chip chip--nodata">Terjadwal</span><b>0%</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-scale"/></svg></span>Hubungan Industrial<span class="chip chip--nodata">Terjadwal</span><b>0%</b></li>
+                </ul>
+              </div>
+              <!-- Hire -->
+              <div class="pv" data-pv="hire" role="img" aria-label="Contoh papan rekrutmen dengan empat posisi dan tahap seleksinya" hidden>
+                <div class="pv__head" aria-hidden="true"><span class="pv__title">Pipeline Rekrutmen</span><span class="pv__meta">Contoh papan klien</span></div>
+                <ul class="pv__rows" aria-hidden="true">
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-user"/></svg></span>Staf Admin Keuangan<span class="chip chip--code">Interview User</span><b>4 kandidat</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-user"/></svg></span>Supervisor Produksi<span class="chip chip--code">Psikotes</span><b>7 kandidat</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-user"/></svg></span>Sales Executive<span class="chip chip--healthy">Offering</span><b>1 kandidat</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-user"/></svg></span>HR Generalist<span class="chip chip--nodata">Profil Jabatan</span><b>Baru</b></li>
+                </ul>
+              </div>
+              <!-- Mind -->
+              <div class="pv" data-pv="mind" role="img" aria-label="Contoh jadwal sesi konseling, coaching, dan asesmen kepemimpinan" hidden>
+                <div class="pv__head" aria-hidden="true"><span class="pv__title">Jadwal Sesi</span><span class="pv__meta">Contoh jadwal klien</span></div>
+                <ul class="pv__rows" aria-hidden="true">
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-heart-handshake"/></svg></span>Konseling Individu<span class="chip chip--code">Sel · 10.00</span><b>Rahasia</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-users"/></svg></span>Coaching Manajer<span class="chip chip--code">Kam · 14.00</span><b>Sesi 3/6</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-target"/></svg></span>Leadership Readiness<span class="chip chip--code">Jum · 09.00</span><b>Asesmen</b></li>
+                </ul>
+              </div>
+              <!-- Lab -->
+              <div class="pv" data-pv="lab" role="img" aria-label="Contoh agenda Kompeten Lab: workshop, kelas, dan e-book" hidden>
+                <div class="pv__head" aria-hidden="true"><span class="pv__title">Agenda Lab</span><span class="pv__meta">Contoh agenda</span></div>
+                <ul class="pv__rows" aria-hidden="true">
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-graduation"/></svg></span>Workshop Struktur Gaji<span class="chip chip--code">Offline</span><b>Jakarta</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-file-text"/></svg></span>Kelas Peraturan Perusahaan<span class="chip chip--code">Online</span><b>Zoom</b></li>
+                  <li><span class="icon-tile icon-tile--sm"><svg class="icon icon--sm"><use href="#i-file-text"/></svg></span>E-book Onboarding<span class="chip chip--healthy">Tersedia</span><b>PDF</b></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating stat card (§7.7). DUMMY: replace with a real, approved client result before publishing -->
+          <div class="stat-card" data-stat-card data-dummy>
+            <span class="chip chip--lime">Hasil klien</span>
+            <p class="stat-card__label">Turnover karyawan, 6 bulan setelah Kompeten Partner</p>
+            <p class="stat-card__value">Turun <span data-count="38">38</span>%</p>
+            <p class="stat-card__note">Jaringan kedai kopi, 4 cabang di Bandung</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4 · CEK KESEHATAN HR + COVERAGE (L4, §7.8) ============ -->
+    <section class="section showcase" id="cek-kesehatan" aria-labelledby="ohc-title">
+      <div class="container">
+        <div class="showcase__head" data-reveal>
+          <p class="section-label">[ <em>Cek Kesehatan HR</em> ]</p>
+          <h2 class="h1" id="ohc-title">Kenali Kesehatan HR Anda<br><em class="serif">dalam 10 Menit</em></h2>
+          <p class="intro-p">Jawab pertanyaan singkat tentang aturan kerja, gaji, rekrutmen, dan pengembangan tim. Hasilnya: skor kesehatan HR dan dua area yang perlu dibenahi lebih dulu.</p>
+        </div>
+
+        <div class="stage">
+          <div class="stage__map" data-map>
+            <img src="assets/indonesia-dots.svg" width="928" height="348" alt="" loading="lazy">
+            <span class="pin" style="left:25.97%;top:71.55%" title="Jabodetabek"></span>
+            <span class="pin" style="left:27.48%;top:75.29%" title="Bandung–Cimahi"></span>
+            <span class="pin" style="left:38.69%;top:77.47%" title="Surabaya"></span>
+            <span class="pin" style="left:22.56%;top:66.78%" title="Lampung"></span>
+            <span class="pin" style="left:32.54%;top:77.93%" title="Wonosobo"></span>
+          </div>
+
+          <div class="stage__cards">
+            <article class="s-card s-card--cities card-hover" data-stage-card>
+              <p class="s-card__label">Kota yang kami layani</p>
+              <p class="stat-xl"><span data-count="5">5</span>+</p>
+              <ul class="city-list">
+                <li>Jabodetabek</li><li>Bandung–Cimahi</li><li>Surabaya</li><li>Lampung</li><li>Wonosobo</li>
+              </ul>
+            </article>
+
+            <article class="s-card s-card--ohc" data-stage-card>
+              <div class="s-card__top">
+                <h3 class="h3">Cek Kesehatan HR</h3>
+                <span class="chip chip--code">Contoh pertanyaan</span>
+              </div>
+              <ol class="q-list">
+                <li>
+                  <p>Peraturan perusahaan kami diperbarui setidaknya dua tahun sekali.</p>
+                  <div class="scale" aria-hidden="true"><span>Selalu</span><span class="is-on">Sering</span><span>Jarang</span><span>Tidak pernah</span></div>
+                </li>
+                <li><p>Setiap jabatan punya kisaran gaji yang tertulis.</p></li>
+                <li><p>Karyawan baru menjalani onboarding yang terstruktur.</p></li>
+              </ol>
+              <a class="btn btn--dark btn--md btn--block" href="https://wa.me/6285284551505" data-wa="Beranda · Cek Kesehatan HR" data-track="ohc-start" target="_blank" rel="noopener">Mulai Cek Gratis</a>
+              <p class="s-card__fine">Tautan cek dikirim lewat WhatsApp. Gratis, tanpa komitmen.</p>
+            </article>
+
+            <article class="s-card s-card--sched card-hover" data-stage-card>
+              <div class="s-card__top">
+                <h3 class="s-card__title">Jadwal Konsultasi</h3>
+                <span class="s-card__muted">Des 2026</span>
+              </div>
+              <div class="week" aria-hidden="true">
+                <span><i>Sen</i>7</span><span><i>Sel</i>8</span><span class="is-on"><i>Rab</i>9</span><span><i>Kam</i>10</span><span><i>Jum</i>11</span><span><i>Sab</i>12</span><span><i>Min</i>13</span>
+              </div>
+              <ul class="sched-list">
+                <li><span class="avatar" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-user"/></svg></span><span><b>Senior HR Advisor</b><small>10.00 WIB · Online</small></span></li>
+                <li><span class="avatar" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-user"/></svg></span><span><b>Konsultan Rekrutmen</b><small>14.00 WIB · Online</small></span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5 · CARA KERJA (L5, §7.9) ============ -->
+    <section class="section steps" id="cara-kerja" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="steps__head" data-reveal>
+          <div>
+            <p class="section-label">[ <em>Cara Kerja</em> ]</p>
+            <h2 class="h2" id="steps-title">Langkah Sederhana Menuju <em class="serif">HR yang Rapi</em></h2>
+          </div>
+          <p class="steps__aside">Setiap kerja sama dimulai dari data, bukan asumsi. Anda selalu tahu apa yang sedang dikerjakan dan apa langkah berikutnya.</p>
+        </div>
+
+        <ol class="steps__track" data-stagger tabindex="0" aria-label="Tiga langkah kerja sama, bisa digeser">
+          <li class="step card-hover">
+            <div class="frame frame--step">
+              <div class="frame__inner step__preview" aria-hidden="true">
+                <div class="mini-score">
+                  <svg class="score__ring" viewBox="0 0 80 80"><circle cx="40" cy="40" r="33" class="score__track"/><circle cx="40" cy="40" r="33" class="score__val" style="--p:.64"/></svg>
+                  <div class="score__txt"><strong>64%</strong><span>Skor HR</span></div>
+                </div>
+                <div class="mini-bars">
+                  <div><span>Kebijakan</span><i style="--w:72%"></i></div>
+                  <div><span>Gaji</span><i class="is-low" style="--w:44%"></i></div>
+                  <div><span>Rekrutmen</span><i style="--w:68%"></i></div>
+                  <div><span>Kinerja</span><i style="--w:58%"></i></div>
+                </div>
+              </div>
+            </div>
+            <p class="step__no">Langkah 1</p>
+            <h3 class="step__title">Cek Kesehatan HR</h3>
+            <p class="step__desc">Isi Mini OHC secara gratis. Anda mendapat skor per area dan tahu bagian mana yang paling mendesak.</p>
+          </li>
+          <li class="step card-hover">
+            <div class="frame frame--step">
+              <div class="frame__inner step__preview step__chat" aria-hidden="true">
+                <div class="chat-head"><span class="avatar avatar--sm"><svg class="icon icon--xs"><use href="#i-user"/></svg></span><b>HR Advisor KOMPETEN</b></div>
+                <p class="bubble bubble--in">Skor struktur gaji Anda 44%. Kita mulai dari kisaran gaji per jabatan?</p>
+                <p class="bubble bubble--out">Boleh. Kapan bisa mulai?</p>
+                <p class="bubble bubble--in">Minggu depan. Rencana kerjanya saya kirim hari ini.</p>
+              </div>
+            </div>
+            <p class="step__no">Langkah 2</p>
+            <h3 class="step__title">Diskusi &amp; Rekomendasi</h3>
+            <p class="step__desc">HR Advisor membahas hasilnya bersama Anda dan menyusun rencana prioritas yang realistis untuk bisnis Anda.</p>
+          </li>
+          <li class="step card-hover">
+            <div class="frame frame--step">
+              <div class="frame__inner step__preview step__board" aria-hidden="true">
+                <div class="board-col"><span class="board-col__h">Rencana</span><span class="board-card">Survei gaji</span><span class="board-card">Draf PP</span></div>
+                <div class="board-col"><span class="board-col__h">Dikerjakan</span><span class="board-card board-card--on">Grading jabatan</span></div>
+                <div class="board-col"><span class="board-col__h">Selesai</span><span class="board-card board-card--done"><svg class="icon icon--xs"><use href="#i-check"/></svg>Analisis jabatan</span><span class="board-card board-card--done"><svg class="icon icon--xs"><use href="#i-check"/></svg>Kick-off</span></div>
+              </div>
+            </div>
+            <p class="step__no">Langkah 3</p>
+            <h3 class="step__title">Eksekusi Bersama</h3>
+            <p class="step__desc">Kami mengerjakan rencananya bersama tim Anda, dengan progres yang bisa dipantau setiap minggu.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 6 · CLIENT LOGO STRIP ============ -->
+    <section class="logos" id="klien" aria-labelledby="logos-title">
+      <div class="container logos__inner" data-reveal>
+        <h2 class="logos__title" id="logos-title">Dipercaya oleh perusahaan besar Indonesia</h2>
+      </div>
+      <!-- Official logos fetched from public sources (see assets/CREDITS.md). Confirm client permission before publishing -->
+      <div class="marquee" data-logos>
+        <div class="marquee__track">
+          <ul class="marquee__set" aria-label="Klien: BCA, Mandiri, BNI, BRI, Sinarmas, MIND ID"><li class="logo-item"><img src="assets/img/clients/bca.svg" width="1000" height="313" alt="BCA" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/mandiri.svg" width="600" height="175" alt="Mandiri" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/bni.svg" width="529" height="153" alt="BNI" loading="lazy" decoding="async"></li><li class="logo-item"><img class="is-wide" src="assets/img/clients/bri.svg" width="937" height="72" alt="BRI" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/sinarmas.png" width="1280" height="287" alt="Sinarmas" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/mindid.svg" width="489" height="142" alt="MIND ID" loading="lazy" decoding="async"></li></ul>
+          <ul class="marquee__set" aria-hidden="true"><li class="logo-item"><img src="assets/img/clients/bca.svg" width="1000" height="313" alt="" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/mandiri.svg" width="600" height="175" alt="" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/bni.svg" width="529" height="153" alt="" loading="lazy" decoding="async"></li><li class="logo-item"><img class="is-wide" src="assets/img/clients/bri.svg" width="937" height="72" alt="" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/sinarmas.png" width="1280" height="287" alt="" loading="lazy" decoding="async"></li><li class="logo-item"><img src="assets/img/clients/mindid.svg" width="489" height="142" alt="" loading="lazy" decoding="async"></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7 · TESTIMONI (L6, §7.10) ============ -->
+    <section class="section testi" id="testimoni" aria-labelledby="testi-title">
+      <div class="container">
+        <div class="testi__head" data-reveal>
+          <div>
+            <p class="section-label">[ <em>Testimoni</em> ]</p>
+            <h2 class="h2" id="testi-title">Cerita Nyata dari <em class="serif">Klien Kami</em></h2>
+          </div>
+          <p class="testi__aside">Testimoni hanya kami tampilkan dengan izin tertulis klien. Jika nama tidak dapat disebutkan, kami cantumkan industrinya.</p>
+        </div>
+      </div>
+
+      <div class="testi__viewport">
+        <!-- DUMMY: fictional testimonials. Replace with real, written-consent quotes before publishing -->
+        <ul class="testi__track" data-dummy data-carousel tabindex="0" aria-label="Testimoni klien, bisa digeser">
+          <li class="t-card card-hover" data-slide>
+            <div class="t-card__text">
+              <span class="t-card__mark" aria-hidden="true">“</span>
+              <blockquote class="t-card__quote"><p>Dulu saya menghitung lembur dan cuti barista di buku tulis. Sekarang ada aturan kerja dan SOP onboarding yang jelas, karyawan baru mandiri dalam dua minggu, dan saya tidak lagi mengurus gaji sampai tengah malam.</p></blockquote>
+              <p class="t-card__name">Lina Wijaya</p>
+              <p class="t-card__role">Pemilik · Kedai Kopi dan Roti, Bandung</p>
+            </div>
+            <img class="t-card__photo" src="assets/img/testi-1.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Lina Wijaya, pemilik kedai kopi di Bandung">
+          </li>
+          <li class="t-card card-hover" data-slide>
+            <div class="t-card__text">
+              <span class="t-card__mark" aria-hidden="true">“</span>
+              <blockquote class="t-card__quote"><p>Tim kami tumbuh dari 12 ke 40 orang dalam setahun, dan tiap rekrutan terasa seperti berjudi. Kompeten Hire memberi profil peran, tes, dan skor wawancara. Waktu rekrut turun dari enam minggu jadi tiga.</p></blockquote>
+              <p class="t-card__name">Kevin Halim</p>
+              <p class="t-card__role">Co-Founder · Startup Logistik, Jakarta</p>
+            </div>
+            <img class="t-card__photo" src="assets/img/testi-2.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Kevin Halim, co-founder startup logistik di Jakarta">
+          </li>
+          <li class="t-card card-hover" data-slide>
+            <div class="t-card__text">
+              <span class="t-card__mark" aria-hidden="true">“</span>
+              <blockquote class="t-card__quote"><p>Pabrik kami punya 180 karyawan tapi belum punya struktur gaji. Sekarang ada grading jabatan dan peraturan perusahaan yang disahkan, jadi kenaikan gaji tidak lagi bergantung pada siapa yang paling dekat dengan saya.</p></blockquote>
+              <p class="t-card__name">Hendra Gunawan</p>
+              <p class="t-card__role">Direktur · Pabrik Komponen Otomotif, Surabaya</p>
+            </div>
+            <img class="t-card__photo" src="assets/img/testi-3.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Hendra Gunawan, direktur pabrik komponen otomotif di Surabaya">
+          </li>
+          <li class="t-card card-hover" data-slide>
+            <div class="t-card__text">
+              <span class="t-card__mark" aria-hidden="true">“</span>
+              <blockquote class="t-card__quote"><p>Saya butuh mitra diskusi, bukan sekadar vendor. Konsultan Kompeten membantu menyusun KPI dan jalur karier perawat, dan evaluasi kinerja akhirnya berjalan tepat waktu untuk pertama kalinya.</p></blockquote>
+              <p class="t-card__name">Maya Susanto</p>
+              <p class="t-card__role">HR Manager · Jaringan Klinik, Medan</p>
+            </div>
+            <img class="t-card__photo" src="assets/img/testi-4.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Maya Susanto, HR manager jaringan klinik di Medan">
+          </li>
+        </ul>
+      </div>
+
+      <div class="container testi__controls">
+        <div class="testi__tabs" role="group" aria-label="Pilih testimoni">
+          <button type="button" class="testi__tab is-active" data-goto="0" aria-pressed="true">Lina W.</button>
+          <button type="button" class="testi__tab" data-goto="1" aria-pressed="false">Kevin H.</button>
+          <button type="button" class="testi__tab" data-goto="2" aria-pressed="false">Hendra G.</button>
+          <button type="button" class="testi__tab" data-goto="3" aria-pressed="false">Maya S.</button>
+        </div>
+        <div class="testi__arrows">
+          <button type="button" class="icon-btn" data-prev aria-label="Testimoni sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+          <button type="button" class="icon-btn" data-next aria-label="Testimoni berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8 · FOUNDERS (L3 variant) ============ -->
+    <section class="section founders" id="tim" aria-labelledby="founders-title">
+      <div class="container founders__grid">
+        <div class="founders__text" data-reveal>
+          <p class="section-label">[ <em>Tim Kami</em> ]</p>
+          <h2 class="h2" id="founders-title">Setiap Bisnis Layak Punya <em class="serif">Fondasi HR yang Kuat</em></h2>
+          <span class="rule" aria-hidden="true"></span>
+          <p class="founders__p">KOMPETEN didirikan oleh Florence Lumowa dan Sani Pradipto untuk membawa praktik HR yang biasanya hanya dimiliki perusahaan besar ke bisnis yang sedang bertumbuh.</p>
+          <a class="text-link" href="https://www.linkedin.com/company/kompeten-hrmagency/" target="_blank" rel="noopener">Kenali Kami di LinkedIn <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="founders__people" data-stagger>
+          <article class="person card-hover">
+            <div class="person__photo">
+              <img src="assets/img/founder-1.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Florence Lumowa">
+            </div>
+            <h3 class="person__name">Florence Lumowa</h3>
+            <p class="person__role">Co-Founder</p>
+            <p class="person__bio" data-dummy>Fokus pada struktur organisasi, sistem penggajian, dan peraturan perusahaan yang benar-benar bisa dijalankan bisnis berisi 20 sampai 200 karyawan.</p>
+          </article>
+          <article class="person card-hover">
+            <div class="person__photo">
+              <img src="assets/img/founder-2.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Sani Pradipto">
+            </div>
+            <h3 class="person__name">Sani Pradipto</h3>
+            <p class="person__role">Co-Founder</p>
+            <p class="person__bio" data-dummy>Fokus pada rekrutmen, asesmen, dan pengembangan tim, dari seleksi staf pertama sampai menyiapkan calon manajer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9 · KOMPETEN LAB EVENTS: one screen, poster slider right, details left ============ -->
+    <!-- DUMMY: sample events. Fill from the CMS event entries (poster, topic, speaker, date, price) before publishing -->
+    <section class="lab" id="lab" aria-labelledby="lab-title" data-lab>
+      <div class="lab__inner">
+        <div class="lab__head" data-lab-in>
+          <p class="section-label">[ <em>Kompeten Lab</em> ]</p>
+          <h2 class="h2" id="lab-title">Belajar Langsung dari <em class="serif">Praktisi HR</em></h2>
+        </div>
+
+        <div class="lab__viewport" data-lab-in>
+          <ul class="lab__track" data-lab-track aria-label="Poster event Kompeten Lab, bisa digeser">
+          <li class="lab-poster is-active" data-lab-slide>
+            <button type="button" class="lab-poster__btn" aria-label="Tampilkan event: Menyusun Struktur Gaji yang Adil untuk UKM" aria-current="true">
+              <img src="assets/img/lab-1.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Pembicara perempuan di depan peserta workshop HR">
+            </button>
+          </li>
+          <li class="lab-poster" data-lab-slide>
+            <button type="button" class="lab-poster__btn" aria-label="Tampilkan event: Rekrutmen Tanpa Tebak-Tebakan: Wawancara Terstruktur">
+              <img src="assets/img/lab-2.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Fasilitator menulis di papan saat workshop rekrutmen">
+            </button>
+          </li>
+          <li class="lab-poster" data-lab-slide>
+            <button type="button" class="lab-poster__btn" aria-label="Tampilkan event: Peraturan Perusahaan: Dari Draf sampai Pengesahan">
+              <img src="assets/img/lab-3.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Peserta mengikuti webinar HR lewat video conference">
+            </button>
+          </li>
+          <li class="lab-poster" data-lab-slide>
+            <button type="button" class="lab-poster__btn" aria-label="Tampilkan event: KPI untuk Tim Kecil: Dari Target ke Penilaian">
+              <img src="assets/img/lab-4.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Tiga rekan kerja menyusun KPI di depan laptop">
+            </button>
+          </li>
+          </ul>
+        </div>
+
+        <div class="lab__info" aria-live="polite" data-lab-in>
+          <article class="lab-ev is-active" data-lab-info data-dummy>
+            <p class="lab-ev__kicker">[ <em>Event berikutnya</em> ]</p>
+            <h3 class="lab-ev__title">Menyusun Struktur Gaji yang Adil untuk UKM</h3>
+            <p class="lab-ev__desc">Praktik menyusun grading jabatan dan skala gaji langkah demi langkah. Peserta membawa pulang templat Excel dan contoh peraturan perusahaan yang bisa langsung dipakai.</p>
+            <ul class="lab-ev__meta">
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-mic"/></svg><span><span class="visually-hidden">Pembicara: </span>Florence Lumowa, Co-Founder KOMPETEN</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-calendar"/></svg><span><span class="visually-hidden">Tanggal: </span>Sabtu, 23 Januari 2027 · 09.00 sampai 12.00 WIB</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-map-pin"/></svg><span><span class="visually-hidden">Lokasi: </span>Jakarta Selatan dan online via Zoom</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-ticket"/></svg><span><span class="visually-hidden">Biaya: </span>Rp350.000 umum · Rp250.000 member</span></li>
+            </ul>
+            <a class="btn btn--lime btn--md" href="https://wa.me/6285284551505" data-wa="Beranda · Lab · Menyusun Struktur Gaji yang Adil untuk UKM" data-track="wa-lab" target="_blank" rel="noopener">
+              Daftar Event <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </article>
+          <article class="lab-ev" data-lab-info data-dummy>
+            <p class="lab-ev__kicker">[ <em>Akan datang</em> ]</p>
+            <h3 class="lab-ev__title">Rekrutmen Tanpa Tebak-Tebakan: Wawancara Terstruktur</h3>
+            <p class="lab-ev__desc">Latihan menyusun pertanyaan wawancara berbasis kompetensi dan lembar penilaian yang adil. Peserta langsung berpraktik lewat simulasi wawancara.</p>
+            <ul class="lab-ev__meta">
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-mic"/></svg><span><span class="visually-hidden">Pembicara: </span>Sani Pradipto, Co-Founder KOMPETEN</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-calendar"/></svg><span><span class="visually-hidden">Tanggal: </span>Sabtu, 20 Februari 2027 · 13.00 sampai 16.00 WIB</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-map-pin"/></svg><span><span class="visually-hidden">Lokasi: </span>Bandung</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-ticket"/></svg><span><span class="visually-hidden">Biaya: </span>Rp350.000 umum · Rp250.000 member</span></li>
+            </ul>
+            <a class="btn btn--lime btn--md" href="https://wa.me/6285284551505" data-wa="Beranda · Lab · Rekrutmen Tanpa Tebak-Tebakan: Wawancara Terstruktur" data-track="wa-lab" target="_blank" rel="noopener">
+              Daftar Event <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </article>
+          <article class="lab-ev" data-lab-info data-dummy>
+            <p class="lab-ev__kicker">[ <em>Akan datang</em> ]</p>
+            <h3 class="lab-ev__title">Peraturan Perusahaan: Dari Draf sampai Pengesahan</h3>
+            <p class="lab-ev__desc">Alur menyusun, mensosialisasikan, dan mengesahkan peraturan perusahaan untuk bisnis dengan 10 karyawan ke atas, lengkap dengan contoh pasal yang paling sering dipertanyakan.</p>
+            <ul class="lab-ev__meta">
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-mic"/></svg><span><span class="visually-hidden">Pembicara: </span>Florence Lumowa, Co-Founder KOMPETEN</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-calendar"/></svg><span><span class="visually-hidden">Tanggal: </span>Kamis, 11 Maret 2027 · 19.30 sampai 21.00 WIB</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-map-pin"/></svg><span><span class="visually-hidden">Lokasi: </span>Online via Zoom</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-ticket"/></svg><span><span class="visually-hidden">Biaya: </span>Rp150.000 umum · Rp100.000 member</span></li>
+            </ul>
+            <a class="btn btn--lime btn--md" href="https://wa.me/6285284551505" data-wa="Beranda · Lab · Peraturan Perusahaan: Dari Draf sampai Pengesahan" data-track="wa-lab" target="_blank" rel="noopener">
+              Daftar Event <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </article>
+          <article class="lab-ev" data-lab-info data-dummy>
+            <p class="lab-ev__kicker">[ <em>Akan datang</em> ]</p>
+            <h3 class="lab-ev__title">KPI untuk Tim Kecil: Dari Target ke Penilaian</h3>
+            <p class="lab-ev__desc">Menurunkan target bisnis menjadi KPI yang terukur per jabatan, dengan form penilaian bulanan yang tidak menyita waktu pemilik bisnis.</p>
+            <ul class="lab-ev__meta">
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-mic"/></svg><span><span class="visually-hidden">Pembicara: </span>Sani Pradipto, Co-Founder KOMPETEN</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-calendar"/></svg><span><span class="visually-hidden">Tanggal: </span>Sabtu, 17 April 2027 · 09.00 sampai 12.00 WIB</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-map-pin"/></svg><span><span class="visually-hidden">Lokasi: </span>Surabaya dan online via Zoom</span></li>
+              <li><svg class="icon icon--md" aria-hidden="true"><use href="#i-ticket"/></svg><span><span class="visually-hidden">Biaya: </span>Rp350.000 umum · Rp250.000 member</span></li>
+            </ul>
+            <a class="btn btn--lime btn--md" href="https://wa.me/6285284551505" data-wa="Beranda · Lab · KPI untuk Tim Kecil: Dari Target ke Penilaian" data-track="wa-lab" target="_blank" rel="noopener">
+              Daftar Event <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="lab__nav" data-lab-in>
+          <p class="lab__count" aria-hidden="true"><span class="lab__now" data-lab-now>01</span> / 04</p>
+          <div class="lab__arrows">
+            <button type="button" class="icon-btn" data-lab-prev aria-label="Event sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+            <button type="button" class="icon-btn" data-lab-next aria-label="Event berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 10 · FOOTER + CLOSING CTA (§7.17) ============ -->
+  <footer class="footer" id="kontak">
+    <div class="footer__frame">
+      <div class="footer__cta" data-reveal>
+        <h2 class="footer__title">Siap merapikan HR <em class="serif">bisnis Anda?</em></h2>
+        <div class="footer__cta-side">
+          <p>Ceritakan kondisi HR bisnis Anda. Tim kami membalas di jam kerja.</p>
+          <a class="btn btn--lime btn--md" href="https://wa.me/6285284551505" data-wa="Beranda" data-track="wa-footer" target="_blank" rel="noopener">
+            Konsultasi via WhatsApp <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__brand">
+          <p class="footer__logo"><img src="assets/img/logo-white.png" width="400" height="67" loading="lazy" alt="KOMPETEN"></p>
+          <p>Partner HR senior untuk UKM, bisnis keluarga, dan startup di Indonesia.</p>
+          <p class="footer__addr" data-dummy>Jakarta Selatan, DKI Jakarta</p>
+        </div>
+        <nav class="footer__col" aria-label="Layanan">
+          <p class="footer__h">Layanan</p>
+          <ul>
+            <li><a href="#layanan" data-service-link="partner">Kompeten Partner</a></li>
+            <li><a href="#layanan" data-service-link="hire">Kompeten Hire</a></li>
+            <li><a href="#layanan" data-service-link="mind">Kompeten Mind</a></li>
+            <li><a href="#layanan" data-service-link="lab">Kompeten Lab</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Perusahaan">
+          <p class="footer__h">Perusahaan</p>
+          <ul>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#cara-kerja">Cara Kerja</a></li>
+            <li><a href="#testimoni">Testimoni</a></li>
+            <li><a href="https://www.linkedin.com/company/kompeten-hrmagency/jobs/" target="_blank" rel="noopener">Karier</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <p class="footer__h">Kontak</p>
+          <ul>
+            <li><a href="https://wa.me/6285284551505" data-wa="Beranda" target="_blank" rel="noopener"><svg class="icon icon--sm icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>+62 852-8455-1505</a></li>
+            <li><a href="https://www.linkedin.com/company/kompeten-hrmagency/" target="_blank" rel="noopener"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-linkedin"/></svg>kompeten-hrmagency</a></li>
+            <li><a href="https://www.instagram.com/team.kompeten/" target="_blank" rel="noopener"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-instagram"/></svg>@team.kompeten</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 PT Kompeten Satu Negeri</p>
+        <ul class="footer__legal">
+          <!-- TODO: link to the privacy policy page once it is published -->
+          <li><span class="footer__soon">Kebijakan Privasi <small>segera hadir</small></span></li>
+          <li><button type="button" class="footer__btn" data-cookie-open>Pengaturan Cookie</button></li>
+        </ul>
+        <p class="footer__tag">#pilihyangKompeten</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp (§7.18) -->
+  <a class="wa-fab" href="https://wa.me/6285284551505" data-wa="Beranda" data-track="wa-sticky" target="_blank" rel="noopener" aria-label="Chat dengan tim HR lewat WhatsApp">
+    <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <span class="wa-fab__label" aria-hidden="true">Chat dengan tim HR</span>
+  </a>
+
+  <!-- Cookie settings dialog -->
+  <dialog class="cookie" data-cookie aria-labelledby="cookie-title">
+    <form method="dialog" class="cookie__form">
+      <div class="cookie__top">
+        <h2 class="h3" id="cookie-title">Pengaturan Cookie</h2>
+        <button class="icon-btn" value="cancel" aria-label="Tutup pengaturan cookie" formnovalidate><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <p class="cookie__p">Cookie penting selalu aktif agar situs berjalan. Cookie analitik membantu kami memahami halaman mana yang berguna.</p>
+      <div class="cookie__row">
+        <span><b>Cookie penting</b><small>Selalu aktif</small></span>
+        <span class="cookie__fixed">Aktif</span>
+      </div>
+      <label class="cookie__row" for="cookie-analytics">
+        <span><b>Cookie analitik</b><small>Statistik kunjungan tanpa identitas</small></span>
+        <input type="checkbox" id="cookie-analytics" class="switch" data-cookie-analytics>
+      </label>
+      <p class="cookie__status" role="status" data-cookie-status></p>
+      <div class="cookie__actions">
+        <button class="btn btn--dark btn--md" value="save" data-cookie-save>Simpan pilihan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

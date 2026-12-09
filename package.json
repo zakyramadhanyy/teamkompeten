@@ -1,0 +1,17 @@
+{
+  "name": "kompeten-homepage",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "serve": "python3 -m http.server 5173",
+    "map": "node tools/gen-map.mjs",
+    "shots": "node tools/shots.mjs",
+    "check:dummy": "node tools/check-dummy.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
